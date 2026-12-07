@@ -1,0 +1,128 @@
+[
+ {
+  "n": "P1",
+  "start": 1.0,
+  "end": 2.71,
+  "text": "The water came in at night."
+ },
+ {
+  "n": "P2",
+  "start": 3.6,
+  "end": 5.85,
+  "text": "The documents were on the bottom shelf."
+ },
+ {
+  "n": "P3",
+  "start": 7.7,
+  "end": 13.82,
+  "text": "About 1.8 billion people live where a once-in-a-century flood would reach them."
+ },
+ {
+  "n": "W1",
+  "start": 14.7,
+  "end": 18.22,
+  "text": "What if you could see it, right where you stand?"
+ },
+ {
+  "n": "V04",
+  "start": 19.3,
+  "end": 23.77,
+  "text": "A number on a map doesn't tell you what to move. So bring the water home."
+ },
+ {
+  "n": "V05",
+  "start": 31.4,
+  "end": 37.67,
+  "text": "Real scale. A real-size shelf. Sample A rises to twenty centimetres."
+ },
+ {
+  "n": "V06",
+  "start": 39.4,
+  "end": 44.57,
+  "text": "Documents. First aid. Photos. A power strip. All below the line."
+ },
+ {
+  "n": "V07",
+  "start": 46.4,
+  "end": 47.66,
+  "text": "Lift each one above it."
+ },
+ {
+  "n": "V08",
+  "start": 53.0,
+  "end": 54.77,
+  "text": "Everything's dry. It feels done."
+ },
+ {
+  "n": "V09",
+  "start": 58.8,
+  "end": 61.56,
+  "text": "Then, sample B. Fifty-five centimetres."
+ },
+ {
+  "n": "V10",
+  "start": 66.3,
+  "end": 69.79,
+  "text": "It clears the bottom row. The cubes that felt safe are flooded."
+ },
+ {
+  "n": "V11",
+  "start": 74.4,
+  "end": 77.86,
+  "text": "Fifty-five isn't a number. It's your bottom shelf."
+ },
+ {
+  "n": "V12",
+  "start": 94.0,
+  "end": 97.72,
+  "text": "Now you know where the water reaches. And what goes up top."
+ },
+ {
+  "n": "V13",
+  "start": 100.8,
+  "end": 106.58,
+  "text": "Outside, the same idea. The risks you can't see, drawn where you stand."
+ },
+ {
+  "n": "V14",
+  "start": 107.4,
+  "end": 112.27,
+  "text": "Heat. Open paving at forty-four degrees. Shade at thirty-four."
+ },
+ {
+  "n": "V16",
+  "start": 114.4,
+  "end": 118.09,
+  "text": "And neighbours pin what they notice, ready to share with the city."
+ },
+ {
+  "n": "X2",
+  "start": 121.4,
+  "end": 126.21,
+  "text": "Risk you can see where you stand. Before it arrives."
+ },
+ {
+  "n": "X3",
+  "start": 127.0,
+  "end": 134.92,
+  "text": "The mission: make the invisible threats around us impossible to ignore, with every citizen a sensor."
+ },
+ {
+  "n": "X4",
+  "start": 136.2,
+  "end": 142.18,
+  "text": "So the next time the water comes at night, no one has to guess how high it will reach."
+ },
+ {
+  "n": "V17",
+  "start": 145.4,
+  "end": 154.68,
+  "text": "Built in Lens Studio with CLAD agents. Props from Blender scripts. Tested end to end with LEAF. Nine runs out of nine."
+ },
+ {
+  "n": "V18",
+  "start": 158.7,
+  "end": 162.78,
+  "text": "Fifty-five centimetres. Now you can point to it."
+ }
+]

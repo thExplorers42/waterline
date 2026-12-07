@@ -1,0 +1,48 @@
+YOUR UPGRADE: Where the Water Reaches. Right now it's a tabletop diorama with a button, which is a chart, not "draws in the world at real size". Suggested direction; use your judgment:
+- **Signature moment, first 30 s:** the water arrives in the user's own room at real scale. Show a translucent, bright water surface with a glowing waterline at the selected scenario height, for example 45 cm. The user walks through it with WASD and sees what sits below it. The tabletop street can stay as the overview, with one big "See it in my room" action.
+- **Preparedness loop:** place 3–4 labeled fictional household items below the line, such as a power strip, documents, a medicine bag and a phone charger. The user grabs each one and moves it above the line onto a shelf you provide. A tick appears on the item itself. End with "Ready: 4/4 above the line" and a reset to try another scenario level.
+- **Scenario levels:** use fictional and simulated levels, labeled in the scene. They're not forecasts or real data. Heat and pollution stay future directions.
+- **Also fix:** the sideways view that clipped the platform edge.
+WINNING PASS. Saurabh wants every project to be a real contender. The current build passes its criteria, but it's still a minimal proof of concept. Upgrade it against what the judges score. Sources: learn-specs-context/hackathon/sources/learn-specs-rules.md (Stage Two) and the plan-lens references ar-design-rules.md and preview-limits.md.
+
+The four judging criteria carry equal weight. Ties are broken in this order: Design, then Technical, then Innovation.
+1. **Design:** a complete, coherent product, not a technical proof of concept. Give it a clear start state and onboarding line, the core loop, a satisfying end state or summary, a recovery path for mistakes, and a way to try again.
+2. **Technical:** how well you used CLAD, Lens Studio, the Lens Studio MCP and LEAF. Use the CLAD agents and skills for real work, and keep a log of the MCP calls and LEAF runs. Add a "How we built it with CLAD" section to README.md with real evidence. Don't inflate it.
+3. **Innovation:** one moment the judges haven't seen before, visible in the first 30 s of the video.
+4. **Presentation:** an end-to-end video under 3 min that shows the problem, who it's for and why it matters.
+
+The event's design test, in its own words:
+- Glasses **share your view**, **draw in the world** at real size where the thing is, and **leave your body free**. Good AR uses one of these, and great AR combines them.
+- Habits: put information on the thing it's about, not on a floating panel. Show it only when it's needed. Use a few big pinch targets. Keep content where the user is already looking, and use a sound or edge hint for anything out of view.
+- Comfort: main content 0.6–1.6 m away, a little below eye level. The field of view is about 32°×37°. Keep arms low. Use bright content, because black renders transparent.
+- Stand-ins for recognition, AI and live data are fine, but each must be visibly labeled. Never claim a simulated capability is real.
+
+Process:
+- Keep working in your own Lens Studio instance and project. Use the GUI lock for mouse work, and keep each turn short.
+- Use CLAD to build the changes. Update devpost/design-brief.md: keep it a draft, label assumptions, and update its done criteria.
+- Rerun or extend the LEAF scenarios and recheck every criterion in Interactive Preview. Save the evidence.
+- No timebox. Saurabh lifted all time limits: quality comes first. Finish with a working build and full evidence. Still deliver raw preview recordings, a 150-second shot list and voiceover script, README.md, and devpost/submission.md once the product meets the bar.
+- If an upgrade risks breaking the working flow, keep the working version and say so.
+- Don't publish, upload, push, or submit anything. Saurabh will approve those steps.
+- Report evidence paths and real blockers to the coordinator.
+
+THE BAR. The coordinator reviews your evidence against this before calling a project done.
+1. The signature moment works in Interactive Preview and is obvious within 30 s of opening the Lens.
+2. The full product loop runs end to end with the mouse in Interactive Preview: start or onboarding, core loop, mistake or recovery path, end state or summary, and try again.
+3. Every done criterion in the updated brief passes in Preview. LEAF covers every criterion a LEAF test can cover, and the rest is listed as visual or device-only.
+4. Text and markings stay readable at about 1 m in Preview against the evening room, and nothing important relies on dark content. Nothing covers the thing the user is looking at.
+5. Every stand-in is visibly labeled, and nothing claims to be real when it isn't.
+6. Evidence is saved: screenshots of each state, LEAF logs and a criterion map. README.md describes the CLAD, MCP and LEAF use that actually happened. A raw recording of the full flow, the shot list and voiceover, and devpost/submission.md are ready.
+7. Do a critical self-review before reporting. Ask whether a judge who has seen a hundred floating-panel Lenses would remember this one. If not, improve it, then report.
+
+RECORDING SAFETY (mandatory). Never use `screencapture -v`, `-R`, or any region or full-screen recording. A region recording leaked Saurabh's private browser and a chat window. Record only the Lens Studio window, with ScreenCaptureKit's `SCContentFilter(desktopIndependentWindow:)`, or use Lens Studio's own preview capture. Check every frame for foreign content before keeping a file.
+
+## 3. Where the Water Reaches → "See the invisible": climate risk made visible where you stand
+- **Home (built):** flood at real scale and the preparedness loop.
+- **Street (new),** in the Evening Outdoor plaza, as toggles over the same space:
+  - **Heat:** a surface temperature tint on the ground, with shade and tree spots shown cooler.
+  - **Air quality:** a particle haze whose density is set by a sample AQI value.
+  - **Flood depth:** markers.
+  All values are fictional sample data, labeled.
+- **Citizen data (crowdsourcing):** pinch to drop an observation pin ("standing water", "no shade"). Pins persist in-session, with a "Share to city map (simulated)" summary.
+

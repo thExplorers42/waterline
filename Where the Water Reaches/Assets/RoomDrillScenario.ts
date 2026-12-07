@@ -36,7 +36,8 @@ export class RoomDrillScenario extends Scenario {
     expect(this.text("OnboardingLine")).toBe("Two fictional flood levels\nSee one life-size in your room");
     await this.press("SeeInRoom");
     expect(this.drill.isInRoom).toBe(true);
-    expect(findSceneObjectByName("Flood Tabletop").enabled).toBe(false);
+    // The tabletop folds away over 0.35 s before it is disabled.
+    await waitUntil(() => !findSceneObjectByName("Flood Tabletop").enabled, 2000, () => "tabletop still enabled");
     expect(findSceneObjectByName("Drill Station").enabled).toBe(true);
     expect(findSceneObjectByName("Room Water").enabled).toBe(true);
     expect(this.drill.isRising).toBe(true);

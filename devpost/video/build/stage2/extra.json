@@ -1,0 +1,129 @@
+{
+ "brief": [
+  [
+   "H1",
+   "After reset, the street model shows the fictional-data notice, both landmark labels, Sample A, the sample toggle and See it in my room."
+  ],
+  [
+   "H2",
+   "Toggling sample B and back swaps the extents, the condition label and the button text."
+  ],
+  [
+   "H3",
+   "See it in my room shows the shelf station, then water spreads and rises to 20 cm with a glowing waterline. \"Simulated water \u00b7 not a forecast\" and \"floor (assumed)\" are visible."
+  ],
+  [
+   "H4",
+   "All four items start on the floor labeled \"under water\". Dragging each into a cube above the line makes it \"dry\" and plays a confirm sound, and the counter reaches Ready: 4/4."
+  ],
+  [
+   "H5",
+   "Dropping an item outside a cube returns it to the floor with a \"Missed\" hint."
+  ],
+  [
+   "H6",
+   "Try sample B \u00b7 55 cm raises the water. Items in the low cubes become \"flooded\" and the hint says to move them higher. Moving them up reaches 4/4 and plays the finale (bells and sweep)."
+  ],
+  [
+   "H7",
+   "Reset drill returns all items to the floor, and Back to street restores the street model."
+  ],
+  [
+   "S1",
+   "Heat tints the ground from sample surface temperatures, shows shaded spots cooler, and is labeled as fictional sample data."
+  ],
+  [
+   "S2",
+   "Air shows a haze whose density follows the sample AQI, with a label."
+  ],
+  [
+   "S3",
+   "Flood shows depth markers with sample depths."
+  ],
+  [
+   "S4",
+   "A pinch drops a report pin, and pins persist for the session. Share to city map (simulated) shows a summary and sends nothing."
+  ]
+ ],
+ "code": [
+  "def material(name, color, texture=None, tile_cm=4.0, mix=0.0):",
+  "    \"\"\"Base colour = texture (box projected at miniature scale) blended toward a bright tint.",
+  "",
+  "    `mix` pulls dark textures toward `color` so nothing goes near-black on the additive display.",
+  "    \"\"\"",
+  "    if name in materials:",
+  "        return materials[name]",
+  "    mat = bpy.data.materials.new(name)",
+  "    mat.use_nodes = True",
+  "    nodes, links = mat.node_tree.nodes, mat.node_tree.links",
+  "    bsdf = nodes[\"Principled BSDF\"]",
+  "    bsdf.inputs[\"Roughness\"].default_value = 0.8",
+  "    rgba = (*color, 1.0)",
+  "    if texture:",
+  "        coord = nodes.new(\"ShaderNodeTexCoord\")",
+  "        mapping = nodes.new(\"ShaderNodeMapping\")",
+  "        mapping.inputs[\"Scale\"].default_value = (1 / (tile_cm * CM),) * 3",
+  "        image = nodes.new(\"ShaderNodeTexImage\")",
+  "        image.image = bpy.data.images.load(os.path.join(TEX, texture + \".jpg\"))",
+  "        image.projection = \"BOX\"",
+  "        image.projection_blend = 0.25",
+  "        links.new(coord.outputs[\"Object\"], mapping.inputs[\"Vector\"])",
+  "        links.new(mapping.outputs[\"Vector\"], image.inputs[\"Vector\"])",
+  "        blend = nodes.new(\"ShaderNodeMix\")",
+  "        blend.data_type = \"RGBA\"",
+  "        blend.blend_type = \"MIX\"",
+  "        blend.inputs[\"Factor\"].default_value = mix",
+  "        links.new(image.outputs[\"Color\"], blend.inputs[6])",
+  "        blend.inputs[7].default_value = rgba",
+  "        tint = nodes.new(\"ShaderNodeMix\")",
+  "        tint.data_type = \"RGBA\"",
+  "        tint.blend_type = \"MULTIPLY\"",
+  "        tint.inputs[\"Factor\"].default_value = 0.35",
+  "        links.new(blend.outputs[2], tint.inputs[6])"
+ ],
+ "skills": [
+  [
+   "lens-studio-router",
+   "scene setup"
+  ],
+  [
+   "scene-construction",
+   "scene graph"
+  ],
+  [
+   "materials",
+   "surfaces"
+  ],
+  [
+   "shader-graph",
+   "the water shader"
+  ],
+  [
+   "build-mesh",
+   "GLB normalise + orient"
+  ],
+  [
+   "build-sfx",
+   "every sound, synthesised"
+  ],
+  [
+   "specs-leaf-write-scenarios",
+   "three scenarios"
+  ],
+  [
+   "preview-inspection",
+   "live preview checks"
+  ]
+ ],
+ "leaf": [
+  "run1 room_drill_full_loop \"status\":\"succeeded\" 53s",
+  "run1 street_layers_full_loop \"status\":\"succeeded\" 18s",
+  "run1 compare_fictional_flood_extents \"status\":\"succeeded\" 14s",
+  "run2 room_drill_full_loop \"status\":\"succeeded\" 53s",
+  "run2 street_layers_full_loop \"status\":\"succeeded\" 22s",
+  "run2 compare_fictional_flood_extents \"status\":\"succeeded\" 15s",
+  "run3 room_drill_full_loop \"status\":\"succeeded\" 59s",
+  "run3 street_layers_full_loop \"status\":\"succeeded\" 19s",
+  "run3 compare_fictional_flood_extents \"status\":\"succeeded\" 19s"
+ ]
+}

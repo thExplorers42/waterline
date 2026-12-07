@@ -2,13 +2,15 @@
 status: draft
 ---
 
-# Devpost submission draft: Where the Water Reaches
+# Devpost submission draft: Waterline
 
 ## Project name
-Where the Water Reaches
+Waterline
+
+(Lens Studio project folder: Where the Water Reaches)
 
 ## Tagline
-See the invisible: climate risk made visible where you stand.
+See the flood before it finds you.
 
 ## Inspiration
 Flood risk usually reaches people as a colour on a map and a number like "55 cm". The number is accurate, but it isn't felt. People don't picture it against their own sofa, so the papers stay in the bottom drawer and the power strip stays on the floor. Glasses can draw at real size, in the place where the thing would happen. We wanted the number to become a line on your own wall.
@@ -21,7 +23,7 @@ Flood risk usually reaches people as a colour on a map and a number like "55 cm"
   - At sample B, the lowest cubes flood, so you move things higher.
   - When everything is dry, four rising bells play and a light sweeps the shelf.
   - You can reset, or try the other level.
-- **Street layer** (in progress). Toggles over the same outdoor space:
+- **Street layer.** Toggles over the same outdoor space:
   - **Heat:** a sample surface-temperature tint, with shade shown cooler.
   - **Air:** a haze set by a sample AQI.
   - **Flood:** depth markers.
@@ -41,7 +43,7 @@ Flood risk usually reaches people as a colour on a map and a number like "55 cm"
   - **scene-construction, materials and shader-graph.** The water is a custom code-node shader with animated normals, fresnel, a caustic shimmer, glints and a rim fade.
   - **build-mesh.** Every external GLB was normalized and orientation-checked.
   - **build-sfx.** All nine sounds were synthesized offline.
-  - **LEAF.** Three scenarios: `compare_fictional_flood_extents`, `room_drill_full_loop` and `street_layers_full_loop` (the last one TO VERIFY).
+  - **LEAF.** Three scenarios: `compare_fictional_flood_extents`, `room_drill_full_loop` and `street_layers_full_loop`; all three passed three runs in a row.
 - **Assets:**
   - Poly Haven CC0 models (shelves, cardboard box, medical box, picture frame) and textures.
   - A power strip generated with Azure AI Foundry FLUX.2-pro → TRELLIS (MIT) → Blender.
@@ -58,7 +60,7 @@ Flood risk usually reaches people as a colour on a map and a number like "55 cm"
 ## Accomplishments that we're proud of
 - The moment the water reaches the shelf at real scale is readable in seconds, with no explanation.
 - The full loop runs end to end in Interactive Preview with the mouse: start, the drill, missed-drop recovery, sample B, the finale, and reset.
-- LEAF scenarios cover the comparison and the whole drill loop, and both passed in Preview (results in `evidence/winning-pass/`).
+- LEAF: all three scenarios passed three runs in a row in Preview (9/9); the room drill takes 53–59 s per run (results in `evidence/winning-pass/`).
 - Every stand-in is labeled in the scene, next to what it describes.
 
 ## What we learned
@@ -70,7 +72,7 @@ Flood risk usually reaches people as a colour on a map and a number like "55 cm"
 ## What's next
 - Test on SPECS hardware: real floor detection, comfort, and walking around the shelf.
 - Replace the samples with real local flood-depth data, labeled clearly. This needs a data partner and careful wording, since it must not read as a forecast.
-- Finish the street layer and let groups share report pins in a real workshop session.
+- Let groups share street-layer report pins in a real workshop session (sharing is simulated today).
 - Add more household items and more room types.
 
 ## Built with
@@ -78,4 +80,4 @@ Lens Studio, SPECS, Interaction Kit, UIKit, LEAF, CLAD, Lens Studio MCP, TypeScr
 
 ## Links (to fill)
 - Video: TO ADD
-- Repo: TO ADD
+- Repo: https://github.com/thExplorers42/waterline

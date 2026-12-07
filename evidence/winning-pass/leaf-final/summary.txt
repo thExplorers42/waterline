@@ -4,3 +4,6 @@ run1 compare_fictional_flood_extents \"status\":\"succeeded\" 14s
 run2 room_drill_full_loop \"status\":\"succeeded\" 53s
 run2 street_layers_full_loop \"status\":\"succeeded\" 22s
 run2 compare_fictional_flood_extents \"status\":\"succeeded\" 15s
+run3 room_drill_full_loop \"status\":\"succeeded\" 59s
+run3 street_layers_full_loop \"status\":\"succeeded\" 19s
+run3 compare_fictional_flood_extents \"status\":\"succeeded\" 19s

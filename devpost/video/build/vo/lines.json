@@ -1,0 +1,103 @@
+{
+ "voice_id": "onwK4e9ZLuTAKqWW03F9",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.2,
+  "use_speaker_boost": true,
+  "speed": 0.9
+ },
+ "lines": {
+  "V01": {
+   "text": "Fifty-five centimetres.",
+   "dur": 1.55,
+   "loud_before": -22.6
+  },
+  "V02": {
+   "text": "On a flood map, that's a colour on a street.",
+   "dur": 2.415,
+   "loud_before": -22.7
+  },
+  "V03": {
+   "text": "Now point to it on your wall. Hard, isn't it?",
+   "dur": 2.84,
+   "loud_before": -22.5
+  },
+  "V04": {
+   "text": "A number on a map doesn't tell you what to move. So bring the water home.",
+   "dur": 4.465,
+   "loud_before": -22.0
+  },
+  "V05": {
+   "text": "Real scale. A real-size shelf. Sample A rises to twenty centimetres.",
+   "dur": 6.27,
+   "loud_before": -22.0
+  },
+  "V06": {
+   "text": "Documents. First aid. Photos. A power strip. All below the line.",
+   "dur": 5.175,
+   "loud_before": -22.2
+  },
+  "V07": {
+   "text": "Lift each one above it.",
+   "dur": 1.255,
+   "loud_before": -22.3
+  },
+  "V08": {
+   "text": "Everything's dry. It feels done.",
+   "dur": 1.77,
+   "loud_before": -21.7
+  },
+  "V09": {
+   "text": "Then, sample B. Fifty-five centimetres.",
+   "dur": 2.765,
+   "loud_before": -22.2
+  },
+  "V10": {
+   "text": "It clears the bottom row. The cubes that felt safe are flooded.",
+   "dur": 3.495,
+   "loud_before": -21.5
+  },
+  "V11": {
+   "text": "Fifty-five isn't a number. It's your bottom shelf.",
+   "dur": 3.46,
+   "loud_before": -22.2
+  },
+  "V12": {
+   "text": "Now you know where the water reaches. And what goes up top.",
+   "dur": 3.72,
+   "loud_before": -21.7
+  },
+  "V13": {
+   "text": "Outside, the same idea. The risks you can't see, drawn where you stand.",
+   "dur": 5.785,
+   "loud_before": -21.6
+  },
+  "V14": {
+   "text": "Heat. Open paving at forty-four degrees. Shade at thirty-four.",
+   "dur": 4.87,
+   "loud_before": -22.7
+  },
+  "V15": {
+   "text": "Air quality, as haze. Flood depth, at the kerb.",
+   "dur": 3.96,
+   "loud_before": -23.0
+  },
+  "V16": {
+   "text": "And neighbours pin what they notice, ready to share with the city.",
+   "dur": 3.69,
+   "loud_before": -22.2
+  },
+  "V17": {
+   "text": "Built in Lens Studio with CLAD agents. Props from Blender scripts. Tested end to end with LEAF. Nine runs out of nine.",
+   "dur": 9.275,
+   "loud_before": -22.5
+  },
+  "V18": {
+   "text": "Fifty-five centimetres. Now you can point to it.",
+   "dur": 4.075,
+   "loud_before": -22.9
+  }
+ }
+}

@@ -6,7 +6,7 @@ status: draft
 
 **See the invisible: climate risk made visible where you stand.**
 
-The audience, setting, placement and sample values below are design assumptions (marked **Assumption**). Parts the lead is still integrating are marked **TO VERIFY**.
+The audience, setting, placement and sample values below are design assumptions (marked **Assumption**). All parts described are integrated and pass LEAF in Preview.
 
 ## The one spatial moment
 
@@ -41,7 +41,7 @@ Residents of flood-prone ground-floor homes, and the community groups and city t
   - **Water.** Centred on the user and spreading across the floor.
   - **Shelf station.** In front of the user, with tags for the floor and the low, middle and top rows on the shelf itself.
   - **Text.** The notice, title, progress and hint sit above the shelf. Each item carries its own label.
-- **Street layer (Evening Outdoor preview, TO VERIFY).** Layers drawn over the plaza ground. Toggles and report pins sit in place; there's no floating dashboard.
+- **Street layer (Evening Outdoor preview).** Layers drawn over the plaza ground. A compact panel sits to the left so the street ahead stays clear; report pins stand where you drop them.
 
 ## Hands and input
 
@@ -77,7 +77,7 @@ Residents of flood-prone ground-floor homes, and the community groups and city t
 | H6 | **Try sample B · 55 cm** raises the water. Items in the low cubes become "flooded" and the hint says to move them higher. Moving them up reaches 4/4 and plays the finale (bells and sweep). | LEAF `room_drill_full_loop` (state) + visual and audio (finale) |
 | H7 | **Reset drill** returns all items to the floor, and **Back to street** restores the street model. | LEAF `room_drill_full_loop` |
 
-### Street layer (Evening Outdoor, Interactive Preview, TO VERIFY)
+### Street layer (Evening Outdoor, Interactive Preview)
 
 | # | Criterion | Check |
 |---|---|---|

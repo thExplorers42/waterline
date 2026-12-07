@@ -64,7 +64,7 @@ Times are film times. **VO** is the spoken line, with its start shown as `@m:ss.
 
 | # | Time | Beat | Picture | VO (line, start) | Caption | Sound |
 |---|---|---|---|---|---|---|
-| S1 | 1:13–1:21 | Expansion | Fade in. The plaza at dusk. Pinch **Walk my street**, and the panel "On my street · sample data" appears 120 cm ahead. | 09 @1:13.6 "Outside, the same idea. Risks you can't see, drawn where you stand." | Outside, risks you can't see, / drawn where you stand. | hover |
+| S1 | 1:13–1:21 | Expansion | Fade in. The plaza at dusk. Pinch **Walk my street**, and the panel "On my street · sample data" appears to the left, leaving the plaza ahead clear. | 09 @1:13.6 "Outside, the same idea. Risks you can't see, drawn where you stand." | Outside, risks you can't see, / drawn where you stand. | hover |
 | S2 | 1:21–1:29 | Heat | Toggle **Heat**: a ground temperature tint 6 m around the user, cooler under the shade spots. In-scene: "Sample surface temp · fictional", "Open paving · 44°C", "Shade · 34°C". | 10 @1:21.3 "Heat, from sample temperatures. The shade stays cooler than open paving." | Heat, from sample temperatures. / Shade stays cooler. | hover |
 | S3 | 1:29–1:35 | Air | Toggle **Air**: a slow particle haze. In-scene: "Sample AQI 160 · fictional". | 11 @1:29.5 "Air, as a haze from a sample air quality reading." | Air: a haze from a sample / air quality reading. | hover |
 | S4 | 1:35–1:40 | Flood | Toggle **Flood**: depth posts with a cyan band and a faint water sheet. In-scene: "Sample flood depth 35 cm". | 12 @1:35.4 "And flood depth, marked at the kerb." | And flood depth, at the kerb. | hover |

@@ -1,0 +1,22 @@
+{"voice_id": "onwK4e9ZLuTAKqWW03F9", "model": "eleven_multilingual_v2",
+ "settings": {"stability":0.5,"similarity_boost":0.8,"style":0.2,"use_speaker_boost":true,"speed":0.9},
+ "seed": 11, "lines": [
+ ["V01","Fifty-five centimetres.",0.8],
+ ["V02","On a flood map, that's a colour on a street.",0.8],
+ ["V03","Now point to it on your wall. Hard, isn't it?",1.0],
+ ["V04","A number on a map doesn't tell you what to move. So bring the water home.",1.0],
+ ["V05","Real scale. A real-size shelf. Sample A rises to twenty centimetres.",0.8],
+ ["V06","Documents. First aid. Photos. A power strip. All below the line.",0.8],
+ ["V07","Lift each one above it.",1.0],
+ ["V08","Everything's dry. It feels done.",1.0],
+ ["V09","Then, sample B. Fifty-five centimetres.",0.8],
+ ["V10","It clears the bottom row. The cubes that felt safe are flooded.",1.0],
+ ["V11","Fifty-five isn't a number. It's your bottom shelf.",1.0],
+ ["V12","Now you know where the water reaches. And what goes up top.",1.0],
+ ["V13","Outside, the same idea. The risks you can't see, drawn where you stand.",0.8],
+ ["V14","Heat. Open paving at forty-four degrees. Shade at thirty-four.",0.8],
+ ["V15","Air quality, as haze. Flood depth, at the kerb.",0.8],
+ ["V16","And neighbours pin what they notice, ready to share with the city.",1.0],
+ ["V17","Built in Lens Studio with CLAD agents. Props from Blender scripts. Tested end to end with LEAF. Nine runs out of nine.",1.0],
+ ["V18","Fifty-five centimetres. Now you can point to it.",0.5]
+]}

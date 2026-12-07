@@ -1,0 +1,36 @@
+# prototype/tools/build_room_props.py (Blender)
+
+def lift_albedo(image, amount, name):
+    """Brighten darks more than lights: p' = 1 - (1 - p)^(1 + amount*2). Keeps texture detail."""
+    pixels = np.empty(len(image.pixels), dtype=np.float32)
+    image.pixels.foreach_get(pixels)
+    rgba = pixels.reshape(-1, 4)
+    rgba[:, :3] = 1.0 - np.power(1.0 - np.clip(rgba[:, :3], 0, 1), 1.0 + amount * 2.0)
+    out = bpy.data.images.new(name, image.size[0], image.size[1], alpha=True)
+    out.pixels.foreach_set(rgba.reshape(-1))
+    out.filepath_raw = os.path.join(TEX, name + ".png")
+    out.file_format = "PNG"
+    out.save()
+    return out
+
+
+def finish_materials(obj, spec, name):
+    for index, slot in enumerate(obj.material_slots):
+        mat = slot.material
+        if not mat or not mat.use_nodes:
+            continue
+        bsdf = next((n for n in mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None)
+        if not bsdf:
+            continue
+        # glTF metallic/roughness maps would override the factors; drop them for a clean non-metal.
+        for socket_name in ("Metallic", "Roughness"):
+            for link in list(bsdf.inputs[socket_name].links):
+                mat.node_tree.links.remove(link)
+        bsdf.inputs["Metallic"].default_value = 0.0
+        bsdf.inputs["Roughness"].default_value = spec["rough"]
+        base = bsdf.inputs["Base Color"]
+        if spec["lift"] > 0 and base.links:
+            node = base.links[0].from_node
+            if node.type == "TEX_IMAGE" and node.image:
+                node.image = lift_albedo(node.image, spec["lift"], f"{name}_{index}_albedo")
+
