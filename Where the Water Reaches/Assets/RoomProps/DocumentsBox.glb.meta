@@ -1,0 +1,134 @@
+- !<AssetImportMetadata/8c6029b7-3d34-4499-a789-06479aaaa0d2>
+  ImportedAssetIds:
+    .hidden/cardboard_box_01: !<reference> eb36ed04-274b-406e-940d-ff1a4a3658fa
+    26ba073d67b9d0dd: !<reference> 8444aff6-7ecc-4403-8c3b-ed5c8f8f4be6
+    657c264db4d38ac9: !<reference> 8a0e17f8-8eea-45ba-8728-6c53841ca014
+    88ab437fd121cc69: !<reference> fe531113-82ee-4187-bcdd-95c4fc0206c9
+    Materials/cardboard_box_01: !<reference> 9a514af5-1c2b-4f68-a095-1690c062a401
+    Materials/cardboard_box_01|cardboard_box_01|GraphPassInfo: !<reference> a3ccbb34-479d-4917-b2e7-9a0538e87bf4
+    Meshes/cardboard_box_01: !<reference> 68e84eef-fcec-4cbf-b2f3-99bbdc8b54f7
+    Scene: !<reference> 13958aff-81eb-48a5-b78f-8a7955c91f83
+    Textures/DocumentsBox_0_albedo: !<reference> ce14b8ca-6294-42b2-b966-630d8c999d49
+    Textures/cardboard_box_01_nor_gl_1k: !<reference> 58b721ca-2195-4e38-a990-188b636e818b
+    bb293e56234bb8b4: !<reference> 93523de6-9a26-4332-abae-8301c04fbe18
+    c727772578db9844: !<reference> 97c5b190-927a-4106-b96f-de00be09504b
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 13958aff-81eb-48a5-b78f-8a7955c91f83
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 9272112f-654a-48c4-9f33-1d4cac05292a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/8444aff6-7ecc-4403-73c4-12a37070b419>
+  PrefabRemaps:
+    []
+  Name: DocumentsBox
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fe531113-82ee-4187-4322-6a3b03fdf936
+  Components:
+    []
+- !<SceneObject/8a0e17f8-8eea-45ba-78d7-93ac7be35feb>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 93523de6-9a26-4332-5451-7cfe3fb041e7
+  Components:
+    []
+- !<ObjectPrefabAssetData/9272112f-654a-48c4-9f33-1d4cac05292a>
+  Prototype: !<ObjectOwner/b83c8d81-5b01-4395-a784-e72e371f9c81>
+    PackagePath: ""
+    objects:
+      - !<own> 8444aff6-7ecc-4403-73c4-12a37070b419
+- !<SceneObject/93523de6-9a26-4332-5451-7cfe3fb041e7>
+  PrefabRemaps:
+    []
+  Name: DocumentsBox
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 97c5b190-927a-4106-4690-21ff41f6afb4
+- !<RenderMeshVisual/97c5b190-927a-4106-4690-21ff41f6afb4>
+  PrefabRemaps:
+    []
+  Name: cardboard_box_01
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9a514af5-1c2b-4f68-a095-1690c062a401
+  Mesh: !<reference> 68e84eef-fcec-4cbf-b2f3-99bbdc8b54f7
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/fe531113-82ee-4187-4322-6a3b03fdf936>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8a0e17f8-8eea-45ba-78d7-93ac7be35feb
+  Components:
+    []

@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/a570ba9d-eb31-492e-8ebb-501870d7f63c>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 23a0daa8-bf66-43e3-a921-bf8b9cbe0c8c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 23a0daa8-bf66-43e3-a921-bf8b9cbe0c8c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c4d074bc-b4ef-4e9f-a7b9-02d82ef7233d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c4d074bc-b4ef-4e9f-a7b9-02d82ef7233d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 1ecec767-eb9b-4274-8e22-132e08b9904a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    enterButton: false
+    font: false
+    root: false
+    tabletop: false
+    unlitMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - tabletop: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      enterButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      root: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      unlitMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject tabletop
+    - // @input SceneObject enterButton
+    - // @input SceneObject root
+    - // @input SceneObject cameraObject
+    - // @input Asset.Material unlitMaterial
+    - // @input Asset.Font font

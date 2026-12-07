@@ -1,0 +1,134 @@
+- !<AssetImportMetadata/960e76e4-cec3-4aed-baf9-d8f91dc8db31>
+  ImportedAssetIds:
+    .hidden/medical_box: !<reference> 00905edc-67e3-438a-ba36-6e466edb6f0f
+    26ba073d67b9d0dd: !<reference> 8928f057-94d9-4db8-96d5-e8559af7e376
+    3aa57f0d58a45416: !<reference> 7b74d94e-cca9-4631-a4bf-ac9772a8fa4a
+    657c264db4d38ac9: !<reference> be1ed6c6-5d94-4b78-a112-e727967a6b2b
+    88ab437fd121cc69: !<reference> 258f2dd9-ca1d-4ddf-a586-dedfa2e8e67b
+    Materials/medical_box: !<reference> 7e5787a2-745e-459c-8e76-c8c4accfa5bc
+    Materials/medical_box|medical_box|GraphPassInfo: !<reference> 67188be8-06c8-44ec-8905-8c6f48b2c4fd
+    Meshes/Cylinder.007: !<reference> 97601f0f-0acc-40e2-8f29-210dbbdb06c8
+    Scene: !<reference> dda59f20-f2ce-4e70-8b9c-8762516f0713
+    Textures/FirstAidTin_0_albedo: !<reference> 437c67f9-9117-42f9-9f90-b2944d474dca
+    Textures/medical_box_nor_gl_1k: !<reference> f2cfcb17-d7db-401e-b0f9-c5b86c1e2eb7
+    cf7d304f602a713f: !<reference> 9f13ed8a-11e2-467f-96db-e6f7678ac0f3
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> dda59f20-f2ce-4e70-8b9c-8762516f0713
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> b26e7d1f-89d3-43af-beea-606e05ed7c81
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/258f2dd9-ca1d-4ddf-5a79-21205d171984>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> be1ed6c6-5d94-4b78-5eed-18d8698594d4
+  Components:
+    []
+- !<RenderMeshVisual/7b74d94e-cca9-4631-5b40-53688d5705b5>
+  PrefabRemaps:
+    []
+  Name: Cylinder.007
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7e5787a2-745e-459c-8e76-c8c4accfa5bc
+  Mesh: !<reference> 97601f0f-0acc-40e2-8f29-210dbbdb06c8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8928f057-94d9-4db8-692a-17aa65081c89>
+  PrefabRemaps:
+    []
+  Name: FirstAidTin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 258f2dd9-ca1d-4ddf-5a79-21205d171984
+  Components:
+    []
+- !<SceneObject/9f13ed8a-11e2-467f-6924-190898753f0c>
+  PrefabRemaps:
+    []
+  Name: FirstAidTin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7b74d94e-cca9-4631-5b40-53688d5705b5
+- !<ObjectPrefabAssetData/b26e7d1f-89d3-43af-beea-606e05ed7c81>
+  Prototype: !<ObjectOwner/324dc066-ef88-4049-9d95-5fcd332413f9>
+    PackagePath: ""
+    objects:
+      - !<own> 8928f057-94d9-4db8-692a-17aa65081c89
+- !<SceneObject/be1ed6c6-5d94-4b78-5eed-18d8698594d4>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9f13ed8a-11e2-467f-6924-190898753f0c
+  Components:
+    []

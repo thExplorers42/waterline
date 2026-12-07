@@ -1,0 +1,224 @@
+SchemaVersion: 1
+Nodes:
+  ChildNodes:
+    Node1:
+      DependencyIndex: 1
+      LevelID: 1
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: 0.4
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: 0.0
+        ScriptName:
+          String: waterOpacity
+        SortIndex:
+          Variable: 1
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Water Opacity
+        Tooltip:
+          String: ""
+      PositionX: -313
+      PositionY: 176
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Water Opacity
+    Node2:
+      DependencyIndex: 2
+      LevelID: 0
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Code:
+          ClassType1: TEXT
+          String: |-
+            input_float waterOpacity;
+            output_vec4 result;
+
+            // Water surface for an additive display: bright, translucent, alive.
+            // World-anchored animated normals, fresnel tint, soft caustic shimmer, a glint and a soft rim.
+            float hash(vec2 p)
+            {
+            	return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
+            }
+
+            float noise(vec2 p)
+            {
+            	vec2 i = floor(p);
+            	vec2 f = fract(p);
+            	vec2 u = f * f * (3.0 - 2.0 * f);
+            	return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y);
+            }
+
+            float waves(vec2 p, float t)
+            {
+            	return noise(p * 0.045 + vec2(t * 0.05, t * 0.03)) * 0.6
+            		+ noise(p * 0.11 - vec2(t * 0.07, -t * 0.04)) * 0.3
+            		+ noise(p * 0.27 + vec2(-t * 0.12, t * 0.09)) * 0.1;
+            }
+
+            void main()
+            {
+            	vec3 wp = system.getSurfacePositionWorldSpace();
+            	float t = system.getTimeElapsed();
+            	vec2 p = wp.xz;
+            	float h = waves(p, t);
+            	float hx = waves(p + vec2(1.5, 0.0), t);
+            	float hz = waves(p + vec2(0.0, 1.5), t);
+            	vec3 n = normalize(vec3((h - hx) * 16.0, 1.0, (h - hz) * 16.0));
+            	vec3 v = normalize(system.getCameraPosition() - wp);
+            	float fres = pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 3.0);
+            	float c1 = noise(p * 0.07 + n.xz * 2.0 + vec2(t * 0.11, -t * 0.06));
+            	float c2 = noise(p * 0.12 - n.xz * 1.5 + vec2(-t * 0.09, t * 0.13));
+            	float caustic = pow(clamp(1.0 - abs(c1 - c2) * 2.2, 0.0, 1.0), 6.0);
+            	vec3 halfway = normalize(normalize(vec3(0.3, 0.9, 0.25)) + v);
+            	float glint = pow(max(dot(n, halfway), 0.0), 80.0);
+            	vec3 shallow = vec3(0.62, 0.9, 1.0);
+            	vec3 deep = vec3(0.24, 0.62, 0.92);
+            	vec3 col = mix(shallow, deep, 0.35 + 0.45 * h);
+            	col += fres * vec3(0.55, 0.82, 1.0) * 0.7;
+            	col += caustic * vec3(0.75, 0.97, 1.0) * 0.4;
+            	col += glint * 0.9;
+            	vec3 lo = system.getAABBMinLocal();
+            	vec3 hi = system.getAABBMaxLocal();
+            	vec3 os = system.getSurfacePositionObjectSpace();
+            	vec2 center = (lo.xz + hi.xz) * 0.5;
+            	float radius = max(hi.x - lo.x, hi.z - lo.z) * 0.5;
+            	float r = length(os.xz - center) / max(radius, 0.0001);
+            	float edge = 1.0 - smoothstep(0.8, 1.0, r);
+            	float alpha = clamp(waterOpacity + fres * 0.3 + caustic * 0.12 + glint * 0.4, 0.0, 0.92) * edge;
+            	result = vec4(min(col, vec3(1.0)), alpha);
+            }
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : Input/Output/Global Types : Extra Functions : Procedural Execution : Lighting Loop : System Built-In Values/Functions"
+        ID:
+          Variable: 0
+        Locked:
+          Variable: false
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          String: Custom Code
+        UseExternalFile:
+          Variable: false
+        waterOpacity:
+          Connection0:
+            NodeLevelID: 1
+            PortID: Output
+          Variable: 0.4
+        ngs_Height:
+          Variable: 600
+        ngs_Version:
+          String: 0.1.0
+        result:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+      PositionX: -59
+      PositionY: 91
+      TemplateID: node_util_custom
+      TemplateVersionMinor: 2
+      Title1: Custom Code
+    Node3:
+      CommentSizeX: 0
+      CommentSizeY: 0
+      DependencyIndex: 3
+      LevelID: 4
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Depth:
+          Variable: 1.0
+        DepthMode:
+          ItemIndex: 0
+          ItemList: "Non-Linear - Normalized [0 to 1] : Linear - Normalized [-1 to 1] : View Space - Non-Normalized [-near to -far]"
+        DontFreezeSpec:
+          Variable: false
+        FinalColor:
+          ClassType1: COLOR
+          Connection0:
+            NodeLevelID: 0
+            PortID: result
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor1:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor2:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor3:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        GSplatPointSize:
+          Variable: 0.0
+        GSplatRotation:
+          Variable: [0.0, 0.0, 0.0, 1.0]
+        GSplatScale:
+          Variable: [0.0, 0.0, 0.0]
+        Motion Vector Pass:
+          ItemIndex: 0
+          ItemList: "Write Velocity and Depth : Discard Velocity but Write Depth : Discard Velocity and Depth"
+        Negative:
+          Variable: false
+        PrevWorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        RayDirection:
+          Variable: [0.0, 1.0, 0.0]
+        RayOrigin:
+          Variable: [0.0, 0.0, 0.0]
+        ShowPrevPos:
+          Variable: false
+        Targets:
+          ItemIndex: 0
+          ItemList: "1 : 2 : 3 : 4"
+        Type:
+          ItemIndex: 0
+          ItemList: "3D : Post Effect : Hair : Gaussian Splatting"
+        WorldNormal:
+          Variable: [0.0, 1.0, 0.0]
+        WorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        WorldTangent:
+          Variable: [0.0, 0.0, 1.0]
+        WriteDepth:
+          Variable: false
+      PositionX: 220
+      PositionY: 90
+      TemplateID: nodes_main_graph
+      Title1: Shader
+      Title2: 3D
+  IsSubGraph0: true
+  IsSubGraph1: true
+  IsSubGraph2: true
+  IsSubGraph3: true
+  LevelID: 0
+  NodeType: 3
+  PositionX: 0
+  PositionY: 0
+  TemplateID: nodes_main_subgraph
+  Title1: ""
+SystemID: dev.snap.shaders

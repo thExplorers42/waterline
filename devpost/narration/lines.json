@@ -1,0 +1,218 @@
+{
+  "title": "Where the Water Reaches: narration",
+  "model": "gpt-4o-mini-tts (Azure AI Foundry)",
+  "voice": "sage",
+  "instructions": "Voice: calm, warm, clear, mid-depth. A person thinking aloud at home in the evening. Unhurried, plain, quietly serious. No excitement, no sales tone. Natural short pauses at full stops.",
+  "format": "wav, PCM 16-bit, 24 kHz, mono",
+  "generated": "2026-12-08",
+  "synthetic_voice": true,
+  "total_narration_s": 94.2,
+  "film_length_s": 135.0,
+  "lines": [
+    {
+      "n": "01",
+      "shot": "H1",
+      "file": "01-H1.wav",
+      "text": "This is a fictional street, with two sample flood levels. Twenty centimetres. And fifty-five.",
+      "caption": [
+        "A fictional street.",
+        "Sample levels: 20 cm and 55 cm"
+      ],
+      "duration_s": 8.6,
+      "film_start_s": 0.3,
+      "film_end_s": 8.9
+    },
+    {
+      "n": "02",
+      "shot": "H2",
+      "file": "02-H2.wav",
+      "text": "On a map, those are just numbers. So I bring the water home.",
+      "caption": [
+        "On a map, just numbers.",
+        "So I bring the water home."
+      ],
+      "duration_s": 5.5,
+      "film_start_s": 9.2,
+      "film_end_s": 14.7
+    },
+    {
+      "n": "03",
+      "shot": "H3",
+      "file": "03-H3.wav",
+      "text": "Simulated water, at real scale, around the shelf in my room.",
+      "caption": [
+        "Simulated water, real scale,",
+        "around the shelf in my room."
+      ],
+      "duration_s": 6.3,
+      "film_start_s": 15.5,
+      "film_end_s": 21.8
+    },
+    {
+      "n": "04",
+      "shot": "H4",
+      "file": "04-H4.wav",
+      "text": "At twenty centimetres, my documents, first aid, photos and power strip are all below the line.",
+      "caption": [
+        "At 20 cm, all four things",
+        "sit below the line."
+      ],
+      "duration_s": 7.8,
+      "film_start_s": 22.0,
+      "film_end_s": 29.8
+    },
+    {
+      "n": "05",
+      "shot": "H5",
+      "file": "05-H5.wav",
+      "text": "So I lift them, one at a time.",
+      "caption": [
+        "So I lift them, one at a time."
+      ],
+      "duration_s": 4.35,
+      "film_start_s": 30.2,
+      "film_end_s": 34.55
+    },
+    {
+      "n": "06",
+      "shot": "H7",
+      "file": "06-H7.wav",
+      "text": "Now the second sample. Fifty-five centimetres.",
+      "caption": [
+        "Now the second sample: 55 cm."
+      ],
+      "duration_s": 5.35,
+      "film_start_s": 45.3,
+      "film_end_s": 50.65
+    },
+    {
+      "n": "07",
+      "shot": "H8",
+      "file": "07-H8.wav",
+      "text": "The low shelf isn't safe any more.",
+      "caption": [
+        "The low shelf isn't safe",
+        "any more."
+      ],
+      "duration_s": 3.45,
+      "film_start_s": 51.6,
+      "film_end_s": 55.05
+    },
+    {
+      "n": "08",
+      "shot": "H10",
+      "file": "08-H10.wav",
+      "text": "Now I know where the water reaches. And what goes on the top shelf.",
+      "caption": [
+        "Now I know where the water",
+        "reaches. And what goes on top."
+      ],
+      "duration_s": 6.3,
+      "film_start_s": 66.4,
+      "film_end_s": 72.7
+    },
+    {
+      "n": "09",
+      "shot": "S1",
+      "file": "09-S1.wav",
+      "text": "Outside, the same idea. Risks you can't see, drawn where you stand.",
+      "caption": [
+        "Outside, risks you can't see,",
+        "drawn where you stand."
+      ],
+      "duration_s": 7.15,
+      "film_start_s": 73.6,
+      "film_end_s": 80.75
+    },
+    {
+      "n": "10",
+      "shot": "S2",
+      "file": "10-S2.wav",
+      "text": "Heat, from sample temperatures. The shade stays cooler than open paving.",
+      "caption": [
+        "Heat, from sample temperatures.",
+        "Shade stays cooler."
+      ],
+      "duration_s": 7.4,
+      "film_start_s": 81.3,
+      "film_end_s": 88.7
+    },
+    {
+      "n": "11",
+      "shot": "S3",
+      "file": "11-S3.wav",
+      "text": "Air, as a haze from a sample air quality reading.",
+      "caption": [
+        "Air: a haze from a sample",
+        "air quality reading."
+      ],
+      "duration_s": 4.95,
+      "film_start_s": 89.5,
+      "film_end_s": 94.45
+    },
+    {
+      "n": "12",
+      "shot": "S4",
+      "file": "12-S4.wav",
+      "text": "And flood depth, marked at the kerb.",
+      "caption": [
+        "And flood depth, at the kerb."
+      ],
+      "duration_s": 3.25,
+      "film_start_s": 95.4,
+      "film_end_s": 98.65
+    },
+    {
+      "n": "13",
+      "shot": "S5",
+      "file": "13-S5.wav",
+      "text": "Neighbours can pin what they notice. Standing water. No shade.",
+      "caption": [
+        "Neighbours pin what they see:",
+        "standing water, no shade."
+      ],
+      "duration_s": 5.9,
+      "film_start_s": 100.6,
+      "film_end_s": 106.5
+    },
+    {
+      "n": "14",
+      "shot": "S6",
+      "file": "14-S6.wav",
+      "text": "Then share it to a city map. Here, that part is simulated.",
+      "caption": [
+        "Share to a city map.",
+        "Here, that part is simulated."
+      ],
+      "duration_s": 5.85,
+      "film_start_s": 108.4,
+      "film_end_s": 114.25
+    },
+    {
+      "n": "15",
+      "shot": "C1",
+      "file": "15-C1.wav",
+      "text": "Built in Lens Studio with CLAD agents, and tested end to end with LEAF.",
+      "caption": [
+        "Built in Lens Studio with CLAD,",
+        "tested end to end with LEAF."
+      ],
+      "duration_s": 7.25,
+      "film_start_s": 116.4,
+      "film_end_s": 123.65
+    },
+    {
+      "n": "16",
+      "shot": "C2",
+      "file": "16-C2.wav",
+      "text": "See the invisible. Then move what matters.",
+      "caption": [
+        "See the invisible.",
+        "Then move what matters."
+      ],
+      "duration_s": 4.8,
+      "film_start_s": 123.9,
+      "film_end_s": 128.7
+    }
+  ]
+}

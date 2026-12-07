@@ -1,0 +1,37 @@
+{
+  "film": "Where the Water Reaches: demo film v1",
+  "canvas": {"width": 1920, "height": 1080, "fps": 30, "audio_rate": 48000},
+  "note": "Fill every TBD in/out (seconds, from the raw file) after recording. film_s is the slot length in the cut; render.py retimes a clip to fit if out-in differs, and warns (disclose any speed-up). Order = film order.",
+  "shots": [
+    {"shot": "H1",  "src": "seg-home-01-tabletop.mp4", "in": "TBD", "out": "TBD", "film_s": 9,  "what": "Tabletop street, toggle sample A 20 cm / B 55 cm, finish on A"},
+    {"shot": "H2",  "src": "seg-home-01-tabletop.mp4", "in": "TBD", "out": "TBD", "film_s": 6,  "what": "Pinch See it in my room; street folds away, shelf grows in"},
+    {"shot": "H3",  "src": "seg-home-01-tabletop.mp4", "in": "TBD", "out": "TBD", "film_s": 7,  "what": "Water spreads across floor and rises to 20 cm; label Simulated water · not a forecast"},
+    {"shot": "H4",  "src": "seg-home-01-tabletop.mp4", "in": "TBD", "out": "TBD", "film_s": 8,  "what": "Hold: four items on the floor read under water, Ready: 0/4"},
+    {"shot": "H5",  "src": "seg-home-02-lift.mp4",     "in": "TBD", "out": "TBD", "film_s": 12, "what": "Drag Documents, First aid, Photos, Power strip into cubes; labels flip to dry; Ready 1..4/4"},
+    {"shot": "H6",  "src": "seg-home-02-lift.mp4",     "in": "TBD", "out": "TBD", "film_s": 3,  "what": "Hold hint: All dry at 20 cm / Now try sample B"},
+    {"shot": "H7",  "src": "seg-home-03-sampleB.mp4",  "in": "TBD", "out": "TBD", "film_s": 6,  "what": "Pinch Try sample B · 55 cm; water climbs past the low cubes"},
+    {"shot": "H8",  "src": "seg-home-03-sampleB.mp4",  "in": "TBD", "out": "TBD", "film_s": 5,  "what": "Items in low cubes flip to flooded; hint Low cubes flooded / Move items higher (flooded sfx)"},
+    {"shot": "H9",  "src": "seg-home-03-sampleB.mp4",  "in": "TBD", "out": "TBD", "film_s": 10, "what": "Move items to the top row; finale: items pop one by one, light sweep, bells"},
+    {"shot": "H10", "src": "seg-home-03-sampleB.mp4",  "in": "TBD", "out": "TBD", "film_s": 7,  "what": "Hold: Drill complete / Only the upper cubes stay dry; Ready: 4/4 · all above the line", "fade_out": 0.4},
+    {"shot": "S1",  "src": "seg-street-01-enter.mp4",  "in": "TBD", "out": "TBD", "film_s": 8,  "what": "Evening Outdoor plaza: Walk my street, panel On my street · sample data appears", "fade_in": 0.4},
+    {"shot": "S2",  "src": "seg-street-02-layers.mp4", "in": "TBD", "out": "TBD", "film_s": 8,  "what": "Toggle Heat: ground tint, Open paving · 44°C vs Shade · 34°C, Sample surface temp · fictional"},
+    {"shot": "S3",  "src": "seg-street-02-layers.mp4", "in": "TBD", "out": "TBD", "film_s": 6,  "what": "Toggle Air: particle haze, Sample AQI 160 · fictional"},
+    {"shot": "S4",  "src": "seg-street-02-layers.mp4", "in": "TBD", "out": "TBD", "film_s": 5,  "what": "Toggle Flood: depth posts with band, Sample flood depth 35 cm"},
+    {"shot": "S5",  "src": "seg-street-03-pins.mp4",   "in": "TBD", "out": "TBD", "film_s": 8,  "what": "Pin: standing water, pinch ground; Pin: no shade, pinch ground"},
+    {"shot": "S6",  "src": "seg-street-03-pins.mp4",   "in": "TBD", "out": "TBD", "film_s": 8,  "what": "Share to city map; card 2 reports ready / simulated, not sent", "fade_out": 0.4},
+    {"shot": "C1",  "src": "seg-home-04-back.mp4",     "in": "TBD", "out": "TBD", "film_s": 8,  "what": "Evening Room: Back to street; tabletop returns (alt: LEAF panel room_drill_full_loop passed, window-only)", "fade_in": 0.4},
+    {"shot": "C2",  "src": "seg-home-04-back.mp4",     "in": "TBD", "out": "TBD", "film_s": 5,  "what": "Hold the tabletop street, camera eases back", "fade_out": 0.5}
+  ],
+  "end_card_s": 6,
+  "title_overlay": {"start": 9.5, "end": 14.5},
+  "tags": [
+    {"text": "Simulated water · not a forecast", "start": 0, "end": 73},
+    {"text": "Fictional sample data", "start": 73, "end": 116}
+  ],
+  "mix": {
+    "lens_audio_gain": 0.9,
+    "music_gain": 0.16,
+    "duck": {"threshold": 0.03, "ratio": 8, "attack_ms": 20, "release_ms": 450},
+    "loudness": {"I": -16, "TP": -1.5, "LRA": 11}
+  }
+}

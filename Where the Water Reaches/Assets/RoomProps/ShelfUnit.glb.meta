@@ -1,0 +1,134 @@
+- !<AssetImportMetadata/5aa50786-a401-4cb7-ac12-19553bf206ac>
+  ImportedAssetIds:
+    .hidden/wooden_display_shelves_01: !<reference> ef2e3136-e1d0-4049-bce3-1e96f9dc04df
+    1a0c8dd51446a7df: !<reference> 608b5789-0cd8-4e1a-986f-576bac788408
+    23a71b097334001a: !<reference> 666c4d31-6e43-4a58-8ba3-798dd75d6ebe
+    26ba073d67b9d0dd: !<reference> f262b6c2-84d3-41e6-9387-657e2b39fb8e
+    657c264db4d38ac9: !<reference> f9a969a1-aef5-45a0-8401-268eedc15cf4
+    88ab437fd121cc69: !<reference> 5819c782-c5e2-4f51-b6bf-a5f8e0c0548b
+    Materials/wooden_display_shelves_01: !<reference> 4fe05677-9f67-41e8-8eeb-003d3a4a063c
+    Materials/wooden_display_shelves_01|wooden_display_shelves_01|GraphPassInfo: !<reference> ee5a64be-4c35-405a-a950-0cec9dbe6ed6
+    Meshes/Cube.026: !<reference> fe234f1b-246e-48e3-bc51-71d8cf8df4e3
+    Scene: !<reference> 664ff8c1-0849-40a2-a986-37e1c651fd65
+    Textures/ShelfUnit_0_albedo: !<reference> e27eb685-83a0-4136-992e-e4b47123afaf
+    Textures/wooden_display_shelves_01_nor_gl_1k: !<reference> 11d204dd-afb1-4f26-99e0-a5cb155fdb4b
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 664ff8c1-0849-40a2-a986-37e1c651fd65
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 22d3a258-6759-45fa-a20d-7e23dd16a6fd
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/22d3a258-6759-45fa-a20d-7e23dd16a6fd>
+  Prototype: !<ObjectOwner/e921327b-a436-4509-81a3-c092efbc7a78>
+    PackagePath: ""
+    objects:
+      - !<own> f262b6c2-84d3-41e6-6c78-9a81d4c60471
+- !<SceneObject/5819c782-c5e2-4f51-4940-5a071f3fab74>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f9a969a1-aef5-45a0-7bfe-d971123ea30b
+  Components:
+    []
+- !<SceneObject/608b5789-0cd8-4e1a-6790-a89453877bf7>
+  PrefabRemaps:
+    []
+  Name: ShelfUnit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 666c4d31-6e43-4a58-745c-867228a29141
+- !<RenderMeshVisual/666c4d31-6e43-4a58-745c-867228a29141>
+  PrefabRemaps:
+    []
+  Name: Cube.026
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4fe05677-9f67-41e8-8eeb-003d3a4a063c
+  Mesh: !<reference> fe234f1b-246e-48e3-bc51-71d8cf8df4e3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f262b6c2-84d3-41e6-6c78-9a81d4c60471>
+  PrefabRemaps:
+    []
+  Name: ShelfUnit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5819c782-c5e2-4f51-4940-5a071f3fab74
+  Components:
+    []
+- !<SceneObject/f9a969a1-aef5-45a0-7bfe-d971123ea30b>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 608b5789-0cd8-4e1a-6790-a89453877bf7
+  Components:
+    []

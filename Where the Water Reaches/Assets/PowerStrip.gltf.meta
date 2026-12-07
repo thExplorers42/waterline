@@ -1,0 +1,303 @@
+- !<AssetImportMetadata/83a3a930-659a-4052-bf5c-47b26befabc9>
+  ImportedAssetIds:
+    .hidden/cord: !<reference> cb55f153-17b8-4b66-a18c-9a430a592efe
+    0c43ec4fcb933416: !<reference> f650a852-cd41-4090-88fd-261c019ffa1d
+    1a80c89c472204ed: !<reference> 7e6479b6-76a4-4f1f-9823-9f9bc4c41e70
+    2545d007fc2ecb08: !<reference> 32948972-e675-4d85-9b60-00ca54d6cab4
+    26ba073d67b9d0dd: !<reference> 09925ea3-a3be-4aeb-922f-a2b1cdf7259d
+    31540b3860127706: !<reference> 5b02a973-23c2-45db-8f80-b03786a23a01
+    65ba7c33b916716f: !<reference> 7722231c-d6c5-46f6-8c95-5cfc75681e39
+    812ebb32d641fe26: !<reference> 1c09a122-e70f-4b51-9c5d-b947e6ba1797
+    88ab437fd121cc69: !<reference> 1e26518e-a900-4044-b041-672e2fb07a52
+    8c2c6f3cf8d060fd: !<reference> 63299c4e-4762-41e8-bff2-eaf68d01604d
+    Materials/cord: !<reference> 29eef815-a8b8-426a-8caa-f8908eca760c
+    Materials/cord_side: !<reference> 02e38531-6b51-4087-9f17-bd429cf5b2d0
+    Materials/cord_side|cord_side|GraphPassInfo: !<reference> c7b136f7-f501-4a40-afaf-e0bd5be17564
+    Materials/cord|cord|GraphPassInfo: !<reference> 178b767b-f9fe-4245-96eb-af71cb7de1dc
+    Materials/socket: !<reference> 99723836-e835-4833-b0fa-c68b0aa13a01
+    Materials/socket_side: !<reference> 4aea7293-2c09-4e55-be0d-a7801af9faa4
+    Materials/socket_side|socket_side|GraphPassInfo: !<reference> 7b3da2ec-7977-4ebf-96a9-4dc34133e4d9
+    Materials/socket|socket|GraphPassInfo: !<reference> f39c8369-1144-441c-8976-625a9f2bb289
+    Materials/strip: !<reference> 783a178a-5665-4157-9ff5-aa390f99fc17
+    Materials/strip_side: !<reference> 9340c2c3-6953-496e-8ef6-9894cccb2263
+    Materials/strip_side|strip_side|GraphPassInfo: !<reference> 97ae4b9c-d3a2-4952-a547-ce475ef57342
+    Materials/strip|strip|GraphPassInfo: !<reference> 3919c025-c1ef-44ed-b8a0-0dc6ca84ba64
+    Materials/switch: !<reference> 07defbbf-1973-44e5-a8ca-30288365fe3e
+    Materials/switch_side: !<reference> a98cc4a6-b407-4eaf-820a-cd7fa9eb3be0
+    Materials/switch_side|switch_side|GraphPassInfo: !<reference> a49a5a13-5270-4e38-881b-5e5e3e719049
+    Materials/switch|switch|GraphPassInfo: !<reference> a76eca3c-78ea-46d9-bc34-1d397ef8f28f
+    Meshes/Power strip: !<reference> afe38f63-e65d-40fa-b3e6-d79782992afe
+    Meshes/Power strip1: !<reference> cfa31af8-930c-4fc5-af67-b00661804c62
+    Meshes/Power strip2: !<reference> 1dce89fe-e8c0-44c4-80e1-6577e1915bcd
+    Meshes/Power strip3: !<reference> 0afccead-7827-4573-8fe0-57bae876e782
+    Meshes/Power strip4: !<reference> 83e5996d-3ebc-4312-b20c-253378b48e2a
+    Meshes/Power strip5: !<reference> 6e6b63ac-ec60-4448-b96c-01ad5c92eb1b
+    Meshes/Power strip6: !<reference> d74c8ae4-ca45-419a-a7e7-acc5861c22ce
+    Meshes/Power strip7: !<reference> fe2f6a78-936e-4141-813f-55ba7096b6b1
+    Scene: !<reference> 189395e6-d48f-4bb4-8243-e0e33cf86666
+    ae74eaea4b1d1352: !<reference> 6d3d154c-1bad-42d1-968b-52dfa1a1111d
+    dadf77e4863dc6f7: !<reference> 87d84740-73c9-4bcf-b0d1-e91ba62d07ea
+    ea21b4c2f498fed6: !<reference> f7377bb6-d7b3-406f-a144-ea9fda503a7c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 189395e6-d48f-4bb4-8243-e0e33cf86666
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> c641e2c1-9432-4ff8-aa37-5073456670f1
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/09925ea3-a3be-4aeb-6dd0-5d4e3208da62>
+  PrefabRemaps:
+    []
+  Name: PowerStrip
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1e26518e-a900-4044-4fbe-98d1d04f85ad
+  Components:
+    []
+- !<RenderMeshVisual/1c09a122-e70f-4b51-63a2-46b81945e868>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 29eef815-a8b8-426a-8caa-f8908eca760c
+  Mesh: !<reference> d74c8ae4-ca45-419a-a7e7-acc5861c22ce
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1e26518e-a900-4044-4fbe-98d1d04f85ad>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 63299c4e-4762-41e8-400d-150972fe9fb2
+  Components:
+    []
+- !<RenderMeshVisual/32948972-e675-4d85-649f-ff35ab29354b>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 07defbbf-1973-44e5-a8ca-30288365fe3e
+  Mesh: !<reference> 83e5996d-3ebc-4312-b20c-253378b48e2a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5b02a973-23c2-45db-707f-4fc8795dc5fe>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7e6479b6-76a4-4f1f-67dc-60643b3be18f
+    - !<own> f650a852-cd41-4090-7702-d9e3fe6005e2
+    - !<own> 6d3d154c-1bad-42d1-6974-ad205e5eeee2
+    - !<own> f7377bb6-d7b3-406f-5ebb-156025afc583
+    - !<own> 32948972-e675-4d85-649f-ff35ab29354b
+    - !<own> 7722231c-d6c5-46f6-736a-a3038a97e1c6
+    - !<own> 1c09a122-e70f-4b51-63a2-46b81945e868
+    - !<own> 87d84740-73c9-4bcf-4f2e-16e459d2f815
+- !<SceneObject/63299c4e-4762-41e8-400d-150972fe9fb2>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5b02a973-23c2-45db-707f-4fc8795dc5fe
+  Components:
+    []
+- !<RenderMeshVisual/6d3d154c-1bad-42d1-6974-ad205e5eeee2>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 99723836-e835-4833-b0fa-c68b0aa13a01
+  Mesh: !<reference> 1dce89fe-e8c0-44c4-80e1-6577e1915bcd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/7722231c-d6c5-46f6-736a-a3038a97e1c6>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a98cc4a6-b407-4eaf-820a-cd7fa9eb3be0
+  Mesh: !<reference> 6e6b63ac-ec60-4448-b96c-01ad5c92eb1b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/7e6479b6-76a4-4f1f-67dc-60643b3be18f>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 783a178a-5665-4157-9ff5-aa390f99fc17
+  Mesh: !<reference> afe38f63-e65d-40fa-b3e6-d79782992afe
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/87d84740-73c9-4bcf-4f2e-16e459d2f815>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 02e38531-6b51-4087-9f17-bd429cf5b2d0
+  Mesh: !<reference> fe2f6a78-936e-4141-813f-55ba7096b6b1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/c641e2c1-9432-4ff8-aa37-5073456670f1>
+  Prototype: !<ObjectOwner/c8a01400-3ad8-46ce-ad70-d035ab8be6ad>
+    PackagePath: ""
+    objects:
+      - !<own> 09925ea3-a3be-4aeb-6dd0-5d4e3208da62
+- !<RenderMeshVisual/f650a852-cd41-4090-7702-d9e3fe6005e2>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9340c2c3-6953-496e-8ef6-9894cccb2263
+  Mesh: !<reference> cfa31af8-930c-4fc5-af67-b00661804c62
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/f7377bb6-d7b3-406f-5ebb-156025afc583>
+  PrefabRemaps:
+    []
+  Name: Power strip
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4aea7293-2c09-4e55-be0d-a7801af9faa4
+  Mesh: !<reference> 0afccead-7827-4573-8fe0-57bae876e782
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

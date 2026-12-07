@@ -1,0 +1,128 @@
+- !<AssetImportMetadata/483c92c4-a0c6-4c72-9b64-736e56b71dd4>
+  ImportedAssetIds:
+    .hidden/glow: !<reference> 09c4fb81-a70a-416d-b422-b32ba420a72a
+    1edfcbb1c2a59637: !<reference> 7888d963-54e1-4218-9981-7ee4be6a39d7
+    26ba073d67b9d0dd: !<reference> d8534606-63c1-41fa-89dc-374bb0e6d10e
+    2c77b4cc71334af1: !<reference> 8ac1931d-eee8-4fb0-bf39-22ab70691821
+    88ab437fd121cc69: !<reference> d2df2947-3f62-425c-ba6e-3fade87d41da
+    8c2c6f3cf8d060fd: !<reference> 398f305f-8452-4a36-9860-c7756c1c2d3e
+    Materials/glow: !<reference> 3ddacd46-408f-4cac-9a30-f69340502af0
+    Materials/glow|glow|GraphPassInfo: !<reference> 3a20c5f8-be93-4165-bc6a-d7ae17e4cd1d
+    Meshes/ContactRing: !<reference> 50783c73-ca57-489c-b025-246cccd37359
+    Scene: !<reference> 2357f2a4-f60a-45ae-97f9-56bb03d60e33
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 2357f2a4-f60a-45ae-97f9-56bb03d60e33
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 3898ac22-6333-4546-ad2a-8d91a0296e61
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/3898ac22-6333-4546-ad2a-8d91a0296e61>
+  Prototype: !<ObjectOwner/fd2c44f3-2431-4889-a8a5-2663abd3d2b9>
+    PackagePath: ""
+    objects:
+      - !<own> d8534606-63c1-41fa-7623-c8b44f192ef1
+- !<SceneObject/398f305f-8452-4a36-679f-388a93e3d2c1>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8ac1931d-eee8-4fb0-40c6-dd548f96e7de
+  Components:
+    []
+- !<RenderMeshVisual/7888d963-54e1-4218-667e-811b4195c628>
+  PrefabRemaps:
+    []
+  Name: ContactRing
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3ddacd46-408f-4cac-9a30-f69340502af0
+  Mesh: !<reference> 50783c73-ca57-489c-b025-246cccd37359
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8ac1931d-eee8-4fb0-40c6-dd548f96e7de>
+  PrefabRemaps:
+    []
+  Name: ContactRing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7888d963-54e1-4218-667e-811b4195c628
+- !<SceneObject/d2df2947-3f62-425c-4591-c0521782be25>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 398f305f-8452-4a36-679f-388a93e3d2c1
+  Components:
+    []
+- !<SceneObject/d8534606-63c1-41fa-7623-c8b44f192ef1>
+  PrefabRemaps:
+    []
+  Name: ContactRing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d2df2947-3f62-425c-4591-c0521782be25
+  Components:
+    []

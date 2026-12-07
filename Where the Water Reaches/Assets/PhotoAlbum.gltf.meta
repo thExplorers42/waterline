@@ -1,0 +1,203 @@
+- !<AssetImportMetadata/efd249ed-2bdd-4a5d-8923-12b03c8fa05e>
+  ImportedAssetIds:
+    .hidden/album: !<reference> b2a8a1f9-403d-4b4a-907e-57cae4a5cb9e
+    07dd98fcc01e8eb8: !<reference> 007c3278-66cf-4c01-8a2d-a1bd1694d01e
+    26ba073d67b9d0dd: !<reference> 04439d12-e7ba-413d-8d1d-c619674214e2
+    294b6335287f71b6: !<reference> 0bac66ca-5485-4001-80fd-0c5e0f22e928
+    88ab437fd121cc69: !<reference> 498f7825-e68b-4ebd-9ae5-a02254b7b92f
+    8c2c6f3cf8d060fd: !<reference> e6b9e139-8053-4429-9ee2-dad62d07e7cf
+    97420076dc4d1774: !<reference> 9d84f234-1cf0-4667-a4c0-5d52fd0d47ba
+    Materials/album: !<reference> ed84994a-0d3d-420c-8bdd-da44f27a40c6
+    Materials/album_side: !<reference> 48f7a862-7b0d-48e4-b2af-47690f8f2cd0
+    Materials/album_side|album_side|GraphPassInfo: !<reference> f568ff5a-6481-4d66-91c6-b97aec2ee5a7
+    Materials/album|album|GraphPassInfo: !<reference> e62cd7ce-0bd8-4795-b3cd-a984dff43a6d
+    Materials/paper: !<reference> 0a19d3cf-74cf-4124-8548-aadd314f4821
+    Materials/paper_side: !<reference> 105661dd-4941-4995-91a5-8248087f5739
+    Materials/paper_side|paper_side|GraphPassInfo: !<reference> 41b69f3d-8c11-45c5-a771-0d4ad1b20f30
+    Materials/paper|paper|GraphPassInfo: !<reference> 048ec8fa-9659-4519-b15a-d4b3dc37e0b3
+    Meshes/Photo album: !<reference> 9822ce9a-cec8-42d1-89ab-50e5f40156ca
+    Meshes/Photo album1: !<reference> d4a9ed37-762d-478e-9112-82e4cd1c56d3
+    Meshes/Photo album2: !<reference> 0d79342a-27b1-4f63-bb46-19b9c5487c8f
+    Meshes/Photo album3: !<reference> a6966789-a299-423c-92a0-da0eb2950c87
+    Scene: !<reference> 2b2476c3-0b93-46af-9997-741519ee04a5
+    af66d3eac22883d8: !<reference> f374a074-dcd0-4048-9f85-44156c261063
+    c0dc38aabc39b931: !<reference> 91d90109-9eb2-4730-8817-535d53417efb
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 2b2476c3-0b93-46af-9997-741519ee04a5
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> f979143a-6074-4acc-8a88-5eb374c3fcd6
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/007c3278-66cf-4c01-75d2-5e42e96b2fe1>
+  PrefabRemaps:
+    []
+  Name: Photo album
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 48f7a862-7b0d-48e4-b2af-47690f8f2cd0
+  Mesh: !<reference> d4a9ed37-762d-478e-9112-82e4cd1c56d3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/04439d12-e7ba-413d-72e2-39e698bdeb1d>
+  PrefabRemaps:
+    []
+  Name: PhotoAlbum
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 498f7825-e68b-4ebd-651a-5fddab4846d0
+  Components:
+    []
+- !<SceneObject/0bac66ca-5485-4001-7f02-f3a1f0dd16d7>
+  PrefabRemaps:
+    []
+  Name: Photo album
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9d84f234-1cf0-4667-5b3f-a2ad02f2b845
+    - !<own> 007c3278-66cf-4c01-75d2-5e42e96b2fe1
+    - !<own> f374a074-dcd0-4048-607a-bbea93d9ef9c
+    - !<own> 91d90109-9eb2-4730-77e8-aca2acbe8104
+- !<SceneObject/498f7825-e68b-4ebd-651a-5fddab4846d0>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e6b9e139-8053-4429-611d-2529d2f81830
+  Components:
+    []
+- !<RenderMeshVisual/91d90109-9eb2-4730-77e8-aca2acbe8104>
+  PrefabRemaps:
+    []
+  Name: Photo album
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 105661dd-4941-4995-91a5-8248087f5739
+  Mesh: !<reference> a6966789-a299-423c-92a0-da0eb2950c87
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/9d84f234-1cf0-4667-5b3f-a2ad02f2b845>
+  PrefabRemaps:
+    []
+  Name: Photo album
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed84994a-0d3d-420c-8bdd-da44f27a40c6
+  Mesh: !<reference> 9822ce9a-cec8-42d1-89ab-50e5f40156ca
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e6b9e139-8053-4429-611d-2529d2f81830>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0bac66ca-5485-4001-7f02-f3a1f0dd16d7
+  Components:
+    []
+- !<RenderMeshVisual/f374a074-dcd0-4048-607a-bbea93d9ef9c>
+  PrefabRemaps:
+    []
+  Name: Photo album
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a19d3cf-74cf-4124-8548-aadd314f4821
+  Mesh: !<reference> 0d79342a-27b1-4f63-bb46-19b9c5487c8f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/f979143a-6074-4acc-8a88-5eb374c3fcd6>
+  Prototype: !<ObjectOwner/8f310f94-773f-4323-a104-c9fb2f964002>
+    PackagePath: ""
+    objects:
+      - !<own> 04439d12-e7ba-413d-72e2-39e698bdeb1d

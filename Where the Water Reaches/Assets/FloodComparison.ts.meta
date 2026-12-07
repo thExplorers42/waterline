@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/69e0e3f3-1084-406b-b994-ca067909ae81>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 37d15308-55e0-4d52-b4df-1238763acc1d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 37d15308-55e0-4d52-b4df-1238763acc1d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> deecae23-cd12-4695-b94d-54334276c626
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/deecae23-cd12-4695-b94d-54334276c626>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 56cd032b-8e09-494a-8e8a-b6c6c5fb6feb
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    buttonHost: false
+    sampleAExtent: false
+    sampleBExtent: false
+    sampleLabel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - buttonHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sampleLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      sampleAExtent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sampleBExtent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject buttonHost
+    - // @input Component.Text sampleLabel
+    - // @input SceneObject sampleAExtent
+    - // @input SceneObject sampleBExtent

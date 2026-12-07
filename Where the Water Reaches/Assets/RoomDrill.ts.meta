@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/6f83559f-ca07-4067-953d-ca2806262298>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 375e2ea5-9e74-425e-b869-aca9d5a1f582
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 375e2ea5-9e74-425e-b869-aca9d5a1f582
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 165d6efa-d28d-46c0-bee4-79b9c28f63a9
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/165d6efa-d28d-46c0-bee4-79b9c28f63a9>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 50e1ced8-0926-42d4-a8d4-8c28190d2982
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    enterButton: false
+    station: false
+    tabletop: false
+    water: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - tabletop: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      enterButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      station: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      water: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject tabletop
+    - // @input SceneObject enterButton
+    - // @input SceneObject station
+    - // @input SceneObject water
+    - // @input SceneObject cameraObject

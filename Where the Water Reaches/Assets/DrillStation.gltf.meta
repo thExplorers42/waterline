@@ -1,0 +1,611 @@
+- !<AssetImportMetadata/7c7ae7de-5366-437c-b4a9-cf6d45d07643>
+  ImportedAssetIds:
+    .hidden/gauge: !<reference> a8342264-f9e9-4df0-b067-29e20ea009d3
+    1691b669fcb05e44: !<reference> b13894f6-984f-4daa-9d1a-36c45a48294f
+    1900344b15b72769: !<reference> 1429c295-5314-438d-8833-ee0342d787fc
+    1cb5de4f5fa622e8: !<reference> 530124d9-a8df-4442-b2ba-aef2b8efd207
+    26ba073d67b9d0dd: !<reference> a36940eb-8cb5-4364-bd2b-a78f03cddec1
+    293c24da77d7d62f: !<reference> 246048bb-7302-4386-b93d-667b639f5e72
+    300bf10870b77fa0: !<reference> ebac65bb-c8f6-436c-a47b-c304fd9578a0
+    30e4a6180bb3ee61: !<reference> ee6a0214-a444-4ab5-a3f8-a7614fb293d7
+    39aa7849ccbc4c26: !<reference> 7206a967-1616-4aba-9253-f97a90b0ceea
+    449ace3f9704efd5: !<reference> 10314f06-d797-457c-bfbc-937451de8a92
+    5040d72da5d0ff69: !<reference> 6f0e5712-f7e9-4cb3-acd3-5001116c2fb3
+    5b0add47a5e76d14: !<reference> 5c5b7dea-f171-497c-99a9-c3a3aafcb1e0
+    63bce6604c788dd9: !<reference> d0b407e6-7203-4d7b-8de0-925f19a0b939
+    67c598f04ead9be9: !<reference> 39273806-3569-4ab5-843d-ad25804637c1
+    79f1c10c97c17ddc: !<reference> 4460d7df-632c-4eb8-9de9-472795f4297e
+    88ab437fd121cc69: !<reference> a8ae0daa-370d-40b9-9a72-687ffe8a0574
+    8c2c6f3cf8d060fd: !<reference> eb173b12-0ce7-4478-9fd0-1e6d0fa556c7
+    9469f9e3fe702c24: !<reference> 1e86b0a6-e4f4-4d77-b46c-caf160e4deb0
+    Materials/gauge: !<reference> fc11980e-d90c-446c-b52a-7adcc966a59d
+    Materials/gauge_side: !<reference> 44db33a5-4bee-487f-80bf-9a3fd7858d48
+    Materials/gauge_side|gauge_side|GraphPassInfo: !<reference> 3682ed09-655d-402e-afab-6e8d2ae2067d
+    Materials/gauge|gauge|GraphPassInfo: !<reference> be96e71b-c58c-4341-a8f5-a5919ae502b3
+    Materials/glow: !<reference> 11f4d07c-0e31-46e3-abbe-c5e46212a843
+    Materials/glow|glow|GraphPassInfo: !<reference> 745c1c48-02cb-4f1a-a3af-4661f1f00c69
+    Materials/mat: !<reference> 59a7b1e9-210f-42c6-b6eb-5587b50d8bf9
+    Materials/mat_edge: !<reference> 33b28e21-a8c5-45e4-8496-5fb03fb961e8
+    Materials/mat_edge|mat_edge|GraphPassInfo: !<reference> 9687b0d1-ca91-4404-b2ce-3fe4855492b5
+    Materials/mat_side: !<reference> 0548720b-0e09-410e-b24a-9bee1a430974
+    Materials/mat_side|mat_side|GraphPassInfo: !<reference> 578c57c5-85dd-4254-b506-1849b930106a
+    Materials/mat|mat|GraphPassInfo: !<reference> a77a1a92-ee20-4b2e-82e6-7c5723587609
+    Materials/post: !<reference> ec4e36d5-e26f-4cc8-b366-db3c061ed517
+    Materials/post_side: !<reference> 4501cc2f-7ed9-449b-9ec5-d65635aa4c0f
+    Materials/post_side|post_side|GraphPassInfo: !<reference> 7e423fad-04d6-4b5f-bdf4-59d2e7bd9c2e
+    Materials/post|post|GraphPassInfo: !<reference> 5a4b4efd-467e-4cef-a49d-b6c8a1b6c553
+    Materials/tick: !<reference> 389862bd-71f6-48b9-9a27-cd8374ed43f2
+    Materials/tick_a: !<reference> f86fc2aa-a3b4-4ae4-a2bb-0e211b2f4c9a
+    Materials/tick_a_side: !<reference> 4d61e548-6034-4772-bf0f-ec0693b6cf9e
+    Materials/tick_a_side|tick_a_side|GraphPassInfo: !<reference> 298e4f63-21d0-4d80-84b6-12170fa129c2
+    Materials/tick_a|tick_a|GraphPassInfo: !<reference> b271405c-2afc-47f9-9d2e-682a0bb27cb4
+    Materials/tick_b: !<reference> 7cc27af9-4375-4419-98b6-933dbca555ec
+    Materials/tick_b_side: !<reference> 42b17ca9-0a36-4ba0-8951-a14f7e08cf68
+    Materials/tick_b_side|tick_b_side|GraphPassInfo: !<reference> d1c6ff8e-add0-4ef4-bddb-3dafbe1cd882
+    Materials/tick_b|tick_b|GraphPassInfo: !<reference> 0ec02aed-d3dc-4105-86e8-829c3e789cd1
+    Materials/tick_side: !<reference> dbca2fa7-1073-4dd9-9cdb-47a72bf66c12
+    Materials/tick_side|tick_side|GraphPassInfo: !<reference> f990bf2b-342a-4296-a822-abd5ec89d53a
+    Materials/tick|tick|GraphPassInfo: !<reference> e2f802bd-3d1e-40a5-84d6-927a0466c680
+    Materials/trim: !<reference> da28d015-39b7-4673-a9b9-34aedc8376a2
+    Materials/trim_side: !<reference> 73e5193f-ee6d-4ab3-b639-bae310dfdb90
+    Materials/trim_side|trim_side|GraphPassInfo: !<reference> 4da651c1-2b82-45c0-8ce0-af13e6750e53
+    Materials/trim|trim|GraphPassInfo: !<reference> 76cb3a60-ef23-447a-966a-ebf1a61261ff
+    Materials/wood: !<reference> ae2304c8-0b19-4409-b45a-26e60924ecca
+    Materials/wood_side: !<reference> 17455f38-c903-4e35-ae78-ada040a7ef05
+    Materials/wood_side|wood_side|GraphPassInfo: !<reference> 236570c8-d271-4e20-a5f8-b5ed45a72e70
+    Materials/wood|wood|GraphPassInfo: !<reference> 21bb1d6a-f232-4df9-b5a5-cf2d7bc09168
+    Meshes/DepthGauge: !<reference> 90b60a06-887b-4013-a4fa-7088814b1f96
+    Meshes/DepthGauge1: !<reference> ef15fcd2-05bb-4bbb-b839-d3fa6d7b9071
+    Meshes/DepthGauge2: !<reference> 2eaa3bec-dc17-4c0f-ba06-e92fda2f583e
+    Meshes/DepthGauge3: !<reference> 4d65c17c-928a-4cac-9625-17f6f5a9ad51
+    Meshes/DepthGauge4: !<reference> 3d7d8ae1-ceec-4bd5-9605-3da54c244545
+    Meshes/DepthGauge5: !<reference> a253502f-395f-4dcf-ab00-e7694541d80c
+    Meshes/DepthGauge6: !<reference> cb1b1ae2-7f65-429e-a69a-fa2f982c2f49
+    Meshes/DepthGauge7: !<reference> a6b03fc1-e5ce-4507-af8c-b7badc5222a1
+    Meshes/DepthGauge8: !<reference> 44247972-208b-44fd-9fd8-492de2623242
+    Meshes/DepthGauge9: !<reference> 0b2dae99-e4b2-4191-984e-0dca3422818e
+    Meshes/DrillMat: !<reference> 63181183-5b10-4283-b04d-07cc2db07c23
+    Meshes/DrillMat1: !<reference> 72f27543-040e-48aa-aed0-64574a546b1a
+    Meshes/DrillMat2: !<reference> bc59da03-c030-4033-aef4-f685619e0af8
+    Meshes/PracticeShelf: !<reference> dc89c85c-8b87-4117-a634-f0f33e46110a
+    Meshes/PracticeShelf1: !<reference> 95a74d66-bfa8-4a31-886a-e9c46b79a562
+    Meshes/PracticeShelf2: !<reference> ea71cbfa-e3ab-4eeb-8c7e-b6888c09a143
+    Meshes/PracticeShelf3: !<reference> 4eb72cbc-e4fe-4713-b260-4c518421ed53
+    Meshes/PracticeShelf4: !<reference> 6f2bae04-3541-421c-b5df-7e09d1530de0
+    Meshes/PracticeShelf5: !<reference> 6c43f6d4-321c-438a-89d4-1fa48ab0d749
+    Meshes/WaterlineGlow: !<reference> 121f9f78-c012-43a0-98b0-a659232d47d6
+    Scene: !<reference> 8be68ce3-ecbb-4d4f-a709-f7ccd7078962
+    a48f55c76195ecc4: !<reference> 06dd1fa9-8374-4387-9683-f6503017def1
+    b23d212fb52f98cc: !<reference> 676fab47-e412-4f93-b076-7d38230bd64b
+    ba6c32f0ae11ce5e: !<reference> 87223ebe-2e6d-4e65-b43b-d5e3a4506000
+    baed25ad5eae1d93: !<reference> 89d6494c-f98d-4e62-b56d-22a2b5651dd6
+    c1e224072c350cb7: !<reference> a6827556-8bac-43d1-a383-c1499b0322c9
+    c5479ff18d8111f7: !<reference> a3482cf6-7d25-49b6-aeab-71c7116c9ea8
+    f1db8def17e21a64: !<reference> 8d7ea0c0-1ed2-468f-a334-180005b3f8c9
+    f5e2c3eeab24650e: !<reference> 467007ca-1e82-407c-b3c2-acbe2f47281d
+    f7489ed5159793dc: !<reference> 7eb897c6-05a7-4423-874e-09e3c636342f
+    fe1e539818ef8bdd: !<reference> 8c2ff81b-3e7f-45f5-be48-d66fc71df5b1
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 8be68ce3-ecbb-4d4f-a709-f7ccd7078962
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> d323394a-1abb-4f76-8a37-8bb19200c451
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/10314f06-d797-457c-4043-6c8bae21756d>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> dbca2fa7-1073-4dd9-9cdb-47a72bf66c12
+  Mesh: !<reference> 4d65c17c-928a-4cac-9625-17f6f5a9ad51
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/1429c295-5314-438d-77cc-11fcbd287803>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 389862bd-71f6-48b9-9a27-cd8374ed43f2
+  Mesh: !<reference> 2eaa3bec-dc17-4c0f-ba06-e92fda2f583e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/1e86b0a6-e4f4-4d77-4b93-350e9f1b214f>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ae2304c8-0b19-4409-b45a-26e60924ecca
+  Mesh: !<reference> dc89c85c-8b87-4117-a634-f0f33e46110a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/246048bb-7302-4386-46c2-99849c60a18d>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 44db33a5-4bee-487f-80bf-9a3fd7858d48
+  Mesh: !<reference> ef15fcd2-05bb-4bbb-b839-d3fa6d7b9071
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/4460d7df-632c-4eb8-6216-b8d86a0bd681>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 42b17ca9-0a36-4ba0-8951-a14f7e08cf68
+  Mesh: !<reference> a6b03fc1-e5ce-4507-af8c-b7badc5222a1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/467007ca-1e82-407c-4c3d-5341d0b8d7e2>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ec4e36d5-e26f-4cc8-b366-db3c061ed517
+  Mesh: !<reference> ea71cbfa-e3ab-4eeb-8c7e-b6888c09a143
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/530124d9-a8df-4442-4d45-510d47102df8>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ae2304c8-0b19-4409-b45a-26e60924ecca
+  Mesh: !<reference> 44247972-208b-44fd-9fd8-492de2623242
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/5c5b7dea-f171-497c-6656-3c5c55034e1f>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4d61e548-6034-4772-bf0f-ec0693b6cf9e
+  Mesh: !<reference> a253502f-395f-4dcf-ab00-e7694541d80c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/676fab47-e412-4f93-4f89-82c7dcf429b4>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 73e5193f-ee6d-4ab3-b639-bae310dfdb90
+  Mesh: !<reference> 6c43f6d4-321c-438a-89d4-1fa48ab0d749
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6f0e5712-f7e9-4cb3-532c-affeee93d04c>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1e86b0a6-e4f4-4d77-4b93-350e9f1b214f
+    - !<own> 7206a967-1616-4aba-6dac-06856f4f3115
+    - !<own> 467007ca-1e82-407c-4c3d-5341d0b8d7e2
+    - !<own> d0b407e6-7203-4d7b-721f-6da0e65f46c6
+    - !<own> ebac65bb-c8f6-436c-5b84-3cfb026a875f
+    - !<own> 676fab47-e412-4f93-4f89-82c7dcf429b4
+- !<RenderMeshVisual/7206a967-1616-4aba-6dac-06856f4f3115>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 17455f38-c903-4e35-ae78-ada040a7ef05
+  Mesh: !<reference> 95a74d66-bfa8-4a31-886a-e9c46b79a562
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/7eb897c6-05a7-4423-78b1-f61c39c9cbd0>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fc11980e-d90c-446c-b52a-7adcc966a59d
+  Mesh: !<reference> 90b60a06-887b-4013-a4fa-7088814b1f96
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/87223ebe-2e6d-4e65-4bc4-2a1c5baf9fff>
+  PrefabRemaps:
+    []
+  Name: DrillMat
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8c2ff81b-3e7f-45f5-41b7-299038e20a4e
+    - !<own> a6827556-8bac-43d1-5c7c-3eb664fcdd36
+    - !<own> a3482cf6-7d25-49b6-5154-8e38ee936157
+- !<RenderMeshVisual/89d6494c-f98d-4e62-4a92-dd5d4a9ae229>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7cc27af9-4375-4419-98b6-933dbca555ec
+  Mesh: !<reference> cb1b1ae2-7f65-429e-a69a-fa2f982c2f49
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/8c2ff81b-3e7f-45f5-41b7-299038e20a4e>
+  PrefabRemaps:
+    []
+  Name: DrillMat
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 59a7b1e9-210f-42c6-b6eb-5587b50d8bf9
+  Mesh: !<reference> 63181183-5b10-4283-b04d-07cc2db07c23
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/8d7ea0c0-1ed2-468f-5ccb-e7fffa4c0736>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f86fc2aa-a3b4-4ae4-a2bb-0e211b2f4c9a
+  Mesh: !<reference> 3d7d8ae1-ceec-4bd5-9605-3da54c244545
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a3482cf6-7d25-49b6-5154-8e38ee936157>
+  PrefabRemaps:
+    []
+  Name: DrillMat
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 33b28e21-a8c5-45e4-8496-5fb03fb961e8
+  Mesh: !<reference> bc59da03-c030-4033-aef4-f685619e0af8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a36940eb-8cb5-4364-42d4-5870fc32213e>
+  PrefabRemaps:
+    []
+  Name: DrillStation
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a8ae0daa-370d-40b9-658d-97800175fa8b
+  Components:
+    []
+- !<RenderMeshVisual/a6827556-8bac-43d1-5c7c-3eb664fcdd36>
+  PrefabRemaps:
+    []
+  Name: DrillMat
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0548720b-0e09-410e-b24a-9bee1a430974
+  Mesh: !<reference> 72f27543-040e-48aa-aed0-64574a546b1a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a8ae0daa-370d-40b9-658d-97800175fa8b>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> eb173b12-0ce7-4478-602f-e192f05aa938
+  Components:
+    []
+- !<SceneObject/b13894f6-984f-4daa-62e5-c93ba5b7d6b0>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7eb897c6-05a7-4423-78b1-f61c39c9cbd0
+    - !<own> 246048bb-7302-4386-46c2-99849c60a18d
+    - !<own> 1429c295-5314-438d-77cc-11fcbd287803
+    - !<own> 10314f06-d797-457c-4043-6c8bae21756d
+    - !<own> 8d7ea0c0-1ed2-468f-5ccb-e7fffa4c0736
+    - !<own> 5c5b7dea-f171-497c-6656-3c5c55034e1f
+    - !<own> 89d6494c-f98d-4e62-4a92-dd5d4a9ae229
+    - !<own> 4460d7df-632c-4eb8-6216-b8d86a0bd681
+    - !<own> 530124d9-a8df-4442-4d45-510d47102df8
+    - !<own> ee6a0214-a444-4ab5-5c07-589eb04d6c28
+- !<RenderMeshVisual/d0b407e6-7203-4d7b-721f-6da0e65f46c6>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4501cc2f-7ed9-449b-9ec5-d65635aa4c0f
+  Mesh: !<reference> 4eb72cbc-e4fe-4713-b260-4c518421ed53
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/d323394a-1abb-4f76-8a37-8bb19200c451>
+  Prototype: !<ObjectOwner/c1f29c52-2721-4d1d-a16e-9fc2176a6cbd>
+    PackagePath: ""
+    objects:
+      - !<own> a36940eb-8cb5-4364-42d4-5870fc32213e
+- !<SceneObject/eb173b12-0ce7-4478-602f-e192f05aa938>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6f0e5712-f7e9-4cb3-532c-affeee93d04c
+    - !<own> 87223ebe-2e6d-4e65-4bc4-2a1c5baf9fff
+    - !<own> b13894f6-984f-4daa-62e5-c93ba5b7d6b0
+  Components:
+    []
+- !<RenderMeshVisual/ebac65bb-c8f6-436c-5b84-3cfb026a875f>
+  PrefabRemaps:
+    []
+  Name: PracticeShelf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> da28d015-39b7-4673-a9b9-34aedc8376a2
+  Mesh: !<reference> 6f2bae04-3541-421c-b5df-7e09d1530de0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/ee6a0214-a444-4ab5-5c07-589eb04d6c28>
+  PrefabRemaps:
+    []
+  Name: DepthGauge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 17455f38-c903-4e35-ae78-ada040a7ef05
+  Mesh: !<reference> 0b2dae99-e4b2-4191-984e-0dca3422818e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

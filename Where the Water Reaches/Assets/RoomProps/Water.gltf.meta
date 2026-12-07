@@ -1,0 +1,210 @@
+- !<AssetImportMetadata/18ad1676-ae04-47aa-841c-78b7c54acbc4>
+  ImportedAssetIds:
+    .hidden/glow: !<reference> f0770cd1-f305-4e5c-9d0b-33626ba6ea18
+    06181d4fb7e45631: !<reference> 8ae4d842-4fc0-4f14-91ce-b936b44c13f4
+    11559f45db351e1c: !<reference> 3e46c90f-f176-4674-a6f2-93de2b55c3eb
+    26ba073d67b9d0dd: !<reference> 99bc9168-dd7f-4716-ae1e-96d018065d53
+    4f2ec4aefad71f12: !<reference> 50802ba2-2046-49cf-9aa6-d0aecf5b1510
+    5c411a78f5ab3467: !<reference> 8c302925-804e-4a66-bf45-92749e2a9440
+    5fc04f727a43906e: !<reference> c62ee463-7e1c-41d5-b343-5b7c7edecbd2
+    88ab437fd121cc69: !<reference> 0af9e903-8559-4d83-86e8-61a04ac51dc2
+    8c2c6f3cf8d060fd: !<reference> a5a83aa4-6f5a-4d1a-86b6-2449593045a0
+    Materials/glow: !<reference> 6e63a1e6-d3ea-41bc-bd88-6a28292435f2
+    Materials/glow|glow|GraphPassInfo: !<reference> 8bce58a4-80ee-4781-8add-f05a7e6a8f06
+    Materials/wall: !<reference> 03892e6b-8492-44c1-a5e0-e1d5a5435afe
+    Materials/wall|wall|GraphPassInfo: !<reference> ad4f5189-c036-49e0-ab27-e27016803a0b
+    Materials/water: !<reference> af123735-42af-42fd-b23b-f07a1fc8af01
+    Materials/water|water|GraphPassInfo: !<reference> 511a7196-ffbc-4969-9ee5-bae776a2d4f8
+    Meshes/WaterRim: !<reference> 012b56b5-cdee-49f4-bd9f-ee8e06f5c13d
+    Meshes/WaterSide: !<reference> 41fabb5c-a698-403c-b0ac-83468fa7e83a
+    Meshes/WaterSurface: !<reference> 43b10605-1ad4-4328-88f0-e342cba42190
+    Scene: !<reference> ed21ed21-b3b1-4ce3-a01a-03a91199aa92
+    f6cbc03832a7fc56: !<reference> 7a1db131-035e-4180-9f14-bc27cee43c71
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> ed21ed21-b3b1-4ce3-a01a-03a91199aa92
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 958f9c3f-af83-4bbb-a435-93a77768138f
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0af9e903-8559-4d83-7917-9e5fb53ae23d>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a5a83aa4-6f5a-4d1a-7949-dbb6a6cfba5f
+  Components:
+    []
+- !<SceneObject/3e46c90f-f176-4674-590d-6c21d4aa3c14>
+  PrefabRemaps:
+    []
+  Name: WaterSurface
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 50802ba2-2046-49cf-6559-2f5130a4eaef
+- !<RenderMeshVisual/50802ba2-2046-49cf-6559-2f5130a4eaef>
+  PrefabRemaps:
+    []
+  Name: WaterSurface
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> af123735-42af-42fd-b23b-f07a1fc8af01
+  Mesh: !<reference> 43b10605-1ad4-4328-88f0-e342cba42190
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7a1db131-035e-4180-60eb-43d8311bc38e>
+  PrefabRemaps:
+    []
+  Name: WaterRim
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8ae4d842-4fc0-4f14-6e31-46c94bb3ec0b
+- !<RenderMeshVisual/8ae4d842-4fc0-4f14-6e31-46c94bb3ec0b>
+  PrefabRemaps:
+    []
+  Name: WaterRim
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6e63a1e6-d3ea-41bc-bd88-6a28292435f2
+  Mesh: !<reference> 012b56b5-cdee-49f4-bd9f-ee8e06f5c13d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/8c302925-804e-4a66-40ba-6d8b61d56bbf>
+  PrefabRemaps:
+    []
+  Name: WaterSide
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 03892e6b-8492-44c1-a5e0-e1d5a5435afe
+  Mesh: !<reference> 41fabb5c-a698-403c-b0ac-83468fa7e83a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/958f9c3f-af83-4bbb-a435-93a77768138f>
+  Prototype: !<ObjectOwner/8436a56b-4d38-46c6-b3c9-d5b8b56630a2>
+    PackagePath: ""
+    objects:
+      - !<own> 99bc9168-dd7f-4716-51e1-692fe7f9a2ac
+- !<SceneObject/99bc9168-dd7f-4716-51e1-692fe7f9a2ac>
+  PrefabRemaps:
+    []
+  Name: Water
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0af9e903-8559-4d83-7917-9e5fb53ae23d
+  Components:
+    []
+- !<SceneObject/a5a83aa4-6f5a-4d1a-7949-dbb6a6cfba5f>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3e46c90f-f176-4674-590d-6c21d4aa3c14
+    - !<own> 7a1db131-035e-4180-60eb-43d8311bc38e
+    - !<own> c62ee463-7e1c-41d5-4cbc-a4838121342d
+  Components:
+    []
+- !<SceneObject/c62ee463-7e1c-41d5-4cbc-a4838121342d>
+  PrefabRemaps:
+    []
+  Name: WaterSide
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8c302925-804e-4a66-40ba-6d8b61d56bbf
